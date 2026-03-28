@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Membership",
+    "price": 15,
+    "currency": "$",
+    "billing": "/mo",
+    "features": [
+      "Access to Gym Equipment",
+      "Locker Facility",
+      "1 Group Class per Week",
+      "Basic Support",
+      "Free Water Supply",
+      "Changing Room Access"
+    ],
+     "popular": true
+  },
+  {
+    "id": 2,
+    "name": "Standard Membership",
+    "price": 30,
+    "currency": "$",
+    "billing": "/mo",
+    "features": [
+      "Full Gym Access",
+      "Unlimited Group Classes",
+      "Personal Trainer (2 Sessions)",
+      "Diet Plan Guidance",
+      "Priority Support",
+      "Body Progress Tracking"
+    ]
+    
+  },
+  {
+    "id": 3,
+    "name": "Premium Membership",
+    "price": 60,
+    "currency": "$",
+    "billing": "/mo",
+    "features": [
+      "24/7 Gym Access",
+      "Unlimited Personal Training",
+      "Custom Diet Plan",
+      "Spa & Sauna Access",
+      "Dedicated Fitness Coach",
+      "VIP Support"
+    
+    ]
+  }
+]
